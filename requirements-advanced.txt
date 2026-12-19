@@ -1,0 +1,7 @@
+-r requirements.txt
+sentence-transformers>=3,<6
+gensim>=4.3.3,<5
+umap-learn>=0.5.6,<0.6
+hdbscan>=0.8.38,<0.9
+bertopic>=0.16,<0.18
+faiss-cpu>=1.8,<2
